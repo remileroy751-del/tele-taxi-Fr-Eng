@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TeleTaxi Planner</string>
+    <string name="alarm_channel_name">Ride reminders</string>
+    <string name="alarm_channel_desc">Reminder notifications before each scheduled ride</string>
+</resources>
